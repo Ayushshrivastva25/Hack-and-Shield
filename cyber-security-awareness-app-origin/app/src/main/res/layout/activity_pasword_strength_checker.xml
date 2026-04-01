@@ -1,0 +1,56 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginTop="100dp"
+    tools:context=".PasswordStrengthChecker">
+
+    <!-- Title Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter Password to check it"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp"
+        android:textColor="@color/holo_blue_light"
+        android:gravity="center" />
+
+    <!-- Password Input Field -->
+    <EditText
+        android:id="@+id/passwordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Password"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:inputType="textPassword"
+        android:padding="10dp"
+        android:background="@drawable/border"
+        android:layout_marginTop="20dp" />
+
+    <!-- CheckBox for Toggle Visibility -->
+    <CheckBox
+        android:id="@+id/showPasswordCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Show Password"
+        android:textColor="@color/holo_blue_light"
+        android:paddingTop="10dp"
+        android:layout_gravity="center"/>
+
+    <!-- Password Strength Display -->
+    <TextView
+        android:id="@+id/strengthTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Password Strength"
+        android:textColor="@color/holo_blue_light"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:gravity="center" />
+
+</LinearLayout>

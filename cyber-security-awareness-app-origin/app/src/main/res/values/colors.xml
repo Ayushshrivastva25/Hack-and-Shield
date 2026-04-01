@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="semi_transparent_black">#20000000</color>
+    <color name="holo_blue_light">#42A5F5</color> <!-- Soft blue -->
+    <color name="gray">#FFc0c0c0</color>
+    <color name="colorPrimary">#4CAF50</color> <!-- Green -->
+    <color name="colorPrimaryDark">#388E3C</color> <!-- Dark Green -->
+    <color name="colorAccent">#FF4081</color> <!-- Pink -->
+    <color name="colorText">#212121</color> <!-- Dark Gray -->
+    <color name="colorHint">#757575</color> <!-- Light Gray -->
+    <color name="backgroundColor">#FFFFFF</color> <!-- White -->
+    <color name="colorButtonPrimary">#6200EE</color> <!-- Purple -->
+    <color name="colorButtonSecondary">#03DAC5</color> <!-- Teal -->
+    <color name="semi_transparent_white">#66FFFFFF</color>
+    <color name="darker_gray">#A9A9A9</color> <!-- This is a classic darker gray -->
+
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209388784486",
+    "project_id": "hackandshieldbeta",
+    "storage_bucket": "hackandshieldbeta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209388784486:android:3a385562465a6de0abd6a7",
+        "android_client_info": {
+          "package_name": "com.hackandshield.beta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnviuDFvGVJ3PKHdLvAbXDbccLnK9Ax_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

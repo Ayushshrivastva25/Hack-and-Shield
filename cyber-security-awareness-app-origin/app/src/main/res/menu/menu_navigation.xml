@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@mipmap/ic_home" />
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Profile"
+        android:icon="@drawable/ic_profile" />
+    <item
+        android:id="@+id/nav_quizzes"
+        android:title="Quizzes"
+        android:icon="@drawable/ic_quiz" />
+    <item
+        android:id="@+id/nav_news"
+        android:title="News"
+        android:icon="@drawable/ic_news" />
+    <item
+        android:id="@+id/nav_scenario"
+        android:title="Scenarios"
+        android:icon="@drawable/ic_scenarios"/>
+    <item android:id="@+id/nav_lec"
+        android:title="Lectures"
+        android:icon="@mipmap/ic_lec"/>
+    <item android:id="@+id/nav_game"
+        android:title="Games"
+        android:icon="@mipmap/ic_games"/>
+    <item android:id="@+id/nav_abt"
+        android:title="About Us"
+        android:icon="@drawable/ic_info"/>
+</menu>
